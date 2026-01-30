@@ -1,0 +1,12 @@
+[project]
+name = "karley-agent-adk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "a2a-sdk>=0.2.5",
+    "google-adk>=1.2.1",
+    "python-dotenv",
+    "uvicorn",
+]
